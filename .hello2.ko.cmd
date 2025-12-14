@@ -1,0 +1,1 @@
+cmd_/home/dasmo/repos/modules/lab5/hello2.ko := ccache arm-none-linux-gnueabihf-ld -r -EL -z noexecstack -T ./scripts/module-common.lds -T ./arch/arm/kernel/module.lds  --build-id  -o /home/dasmo/repos/modules/lab5/hello2.ko /home/dasmo/repos/modules/lab5/hello2.o /home/dasmo/repos/modules/lab5/hello2.mod.o ;  true
